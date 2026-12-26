@@ -26,14 +26,14 @@ And whatever I build, I try to keep it simple enough that the next person can pi
 ### What I use
 
 <p align="center">
-  <img src="./tools/git-github-actions.webp" width="150" alt="Git and GitHub Actions">
-  <img src="./tools/terraform.webp" width="150" alt="Terraform">
-  <img src="./tools/azure.webp" width="150" alt="Azure">
-  <img src="./tools/docker.webp" width="150" alt="Docker"><br>
-  <img src="./tools/aks.webp" width="150" alt="Azure Kubernetes Service">
-  <img src="./tools/linux.webp" width="150" alt="Linux">
-  <img src="./tools/azure-monitor.webp" width="150" alt="Azure Monitor">
-  <img src="./tools/bash-python.webp" width="150" alt="Bash and Python">
+  <img src="./tools/git-github-actions.webp" width="88" alt="Git and GitHub Actions">
+  <img src="./tools/terraform.webp" width="88" alt="Terraform">
+  <img src="./tools/azure.webp" width="88" alt="Azure">
+  <img src="./tools/docker.webp" width="88" alt="Docker">
+  <img src="./tools/aks.webp" width="88" alt="Azure Kubernetes Service">
+  <img src="./tools/linux.webp" width="88" alt="Linux">
+  <img src="./tools/azure-monitor.webp" width="88" alt="Azure Monitor">
+  <img src="./tools/bash-python.webp" width="88" alt="Bash and Python">
 </p>
 
 ### Let's connect
