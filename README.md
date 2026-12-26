@@ -12,16 +12,16 @@ And whatever I build, I try to keep it simple enough that the next person can pi
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%"><img src="./objects/infrastructure.webp" width="200" alt="Server rack with blinking lights"><br><b>Infrastructure</b><br>Mostly Azure, some AWS. VMs or managed services, whichever fits the job, so nothing is overbuilt.</td>
-    <td align="center" valign="top" width="50%"><img src="./objects/deployments.webp" width="200" alt="Blue and green containers swapping places"><br><b>Deployments</b><br>Blue-green releases with health checks, so updates go out with zero downtime.</td>
+    <td align="center" valign="top" width="50%"><img src="./objects/infrastructure.webp" width="120" alt="Server rack with blinking lights"><br><b>Infrastructure</b><br>Mostly Azure, some AWS. VMs or managed services, whichever fits the job, so nothing is overbuilt.</td>
+    <td align="center" valign="top" width="50%"><img src="./objects/deployments.webp" width="120" alt="Blue and green containers swapping places"><br><b>Deployments</b><br>Blue-green releases with health checks, so updates go out with zero downtime.</td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="50%"><img src="./objects/security.webp" width="200" alt="Padlock clicking shut"><br><b>Security</b><br>Private by default, with SOPs, quarterly reviews and tested backups, so security isn't an afterthought.</td>
-    <td align="center" valign="top" width="50%"><img src="./objects/automation.webp" width="200" alt="Robot arm moving a box"><br><b>Automation</b><br>CI/CD pipelines and scripts that cut day-long jobs to hours, so the team can focus on real work.</td>
+    <td align="center" valign="top" width="50%"><img src="./objects/security.webp" width="120" alt="Padlock clicking shut"><br><b>Security</b><br>Private by default, with SOPs, quarterly reviews and tested backups, so security isn't an afterthought.</td>
+    <td align="center" valign="top" width="50%"><img src="./objects/automation.webp" width="120" alt="Robot arm moving a box"><br><b>Automation</b><br>CI/CD pipelines and scripts that cut day-long jobs to hours, so the team can focus on real work.</td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="50%"><img src="./objects/monitoring.webp" width="200" alt="Gauge going into the red and setting off an alarm"><br><b>Monitoring</b><br>Health checks, metrics and logs, with alerts on top, so I know before users do.</td>
-    <td align="center" valign="top" width="50%"><img src="./objects/cost.webp" width="200" alt="Stack of coins getting smaller"><br><b>Cost</b><br>Right-sizing, tagging and cleanup, so we only pay for what we use.</td>
+    <td align="center" valign="top" width="50%"><img src="./objects/monitoring.webp" width="120" alt="Gauge going into the red and setting off an alarm"><br><b>Monitoring</b><br>Health checks, metrics and logs, with alerts on top, so I know before users do.</td>
+    <td align="center" valign="top" width="50%"><img src="./objects/cost.webp" width="120" alt="Stack of coins getting smaller"><br><b>Cost</b><br>Right-sizing, tagging and cleanup, so we only pay for what we use.</td>
   </tr>
 </table>
 
