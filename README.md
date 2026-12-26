@@ -1,20 +1,41 @@
-<img src="./banner.svg" width="100%" alt="Siva Kumar, DevOps Engineer, Bengaluru. A small city of servers where one breaks and gets replaced while traffic keeps moving.">
+<img src="./banner.webp" width="100%" alt="Siva Kumar, DevOps Engineer II, Bengaluru. A small city of servers where one fails and gets replaced.">
 
-### If you never have to think about the servers, I'm doing my job.
+## Nobody notices infrastructure until it breaks. I'm the reason they don't notice.
 
-I set up cloud infrastructure, get releases out, keep the bill down, and fix things when they break. I help my team do the same.
+I set up cloud infrastructure, keep it secure, get releases out, right-size what we run, and keep an eye on all of it, so problems get caught early and don't come back.
 
-I've been part of everything my company has built so far, from the first deployment to keeping it running.
+If I catch myself doing the same thing twice, I write a script. If I find something running for no reason, I switch it off.
 
-<p>
-  <img src="./tools/azure.svg" width="132" alt="Azure">
-  <img src="./tools/aks.svg" width="132" alt="Azure Kubernetes Service (AKS)">
-  <img src="./tools/aws.svg" width="132" alt="AWS">
-  <img src="./tools/terraform.svg" width="132" alt="Terraform">
-  <br>
-  <img src="./tools/docker.svg" width="132" alt="Docker Swarm">
-  <img src="./tools/github-actions.svg" width="132" alt="GitHub Actions">
-  <img src="./tools/linux.svg" width="132" alt="Linux">
+And whatever I build, I try to keep it simple enough that the next person can pick it up without calling me.
+
+### What I work on
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="./objects/infrastructure.webp" width="200" alt="Server rack with blinking lights"><br><b>Infrastructure</b><br>Mostly Azure, some AWS. VMs or managed services, whichever fits the job, so nothing is overbuilt.</td>
+    <td align="center" valign="top" width="33%"><img src="./objects/deployments.webp" width="200" alt="Blue and green containers swapping places"><br><b>Deployments</b><br>Blue-green releases with health checks, so updates go out with zero downtime.</td>
+    <td align="center" valign="top" width="33%"><img src="./objects/security.webp" width="200" alt="Padlock clicking shut"><br><b>Security</b><br>Private by default, with SOPs, quarterly reviews and tested backups, so security isn't an afterthought.</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="./objects/automation.webp" width="200" alt="Robot arm moving a box"><br><b>Automation</b><br>CI/CD pipelines and scripts that cut day-long jobs to hours, so the team can focus on real work.</td>
+    <td align="center" valign="top" width="33%"><img src="./objects/monitoring.webp" width="200" alt="Gauge going into the red and setting off an alarm"><br><b>Monitoring</b><br>Health checks, metrics and logs, with alerts on top, so I know before users do.</td>
+    <td align="center" valign="top" width="33%"><img src="./objects/cost.webp" width="200" alt="Stack of coins getting smaller"><br><b>Cost</b><br>Right-sizing, tagging and cleanup, so we only pay for what we use.</td>
+  </tr>
+</table>
+
+### What I use
+
+<p align="center">
+  <img src="./tools/git-github-actions.webp" width="150" alt="Git and GitHub Actions">
+  <img src="./tools/terraform.webp" width="150" alt="Terraform">
+  <img src="./tools/azure.webp" width="150" alt="Azure">
+  <img src="./tools/docker.webp" width="150" alt="Docker"><br>
+  <img src="./tools/aks.webp" width="150" alt="Azure Kubernetes Service">
+  <img src="./tools/linux.webp" width="150" alt="Linux">
+  <img src="./tools/azure-monitor.webp" width="150" alt="Azure Monitor">
+  <img src="./tools/bash-python.webp" width="150" alt="Bash and Python">
 </p>
 
-Want to talk DevOps or cloud? **[Find me on LinkedIn](https://www.linkedin.com/in/siva-kumar-7771b51b4/)**
+### Let's connect
+
+If you work in DevOps or cloud and want to swap notes, I'd be happy to connect. You can find me on [LinkedIn](https://www.linkedin.com/in/siva-kumar-7771b51b4/).
