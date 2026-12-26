@@ -34,4 +34,4 @@ And whatever I build, I try to keep it simple enough that the next person can pi
 
 ### Let's connect
 
-If you work in DevOps or cloud and want to swap notes, I'd be happy to connect. You can find me on [LinkedIn](https://www.linkedin.com/in/siva-kumar-7771b51b4/).
+If you work in DevOps or cloud and want to swap notes, I'd be happy to connect.<br>You can find me on <a href="https://www.linkedin.com/in/siva-kumar-7771b51b4/"><img src="./tools/linkedin.svg" width="12" height="12" alt="LinkedIn icon"></a>&nbsp;<a href="https://www.linkedin.com/in/siva-kumar-7771b51b4/">LinkedIn</a>.
