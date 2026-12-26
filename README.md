@@ -1,4 +1,4 @@
-<img src="./banner.webp" width="100%" alt="Siva Kumar, DevOps Engineer II, Bengaluru. A small city of servers where one fails and gets replaced.">
+<img src="./banner.webp" width="100%" alt="Siva Kumar, DevOps Engineer II, Bengaluru. A blue-green release: code is built into containers, deployed to the idle servers, then traffic switches over.">
 
 ## Nobody notices infrastructure until it breaks. I'm the reason they don't notice.
 
@@ -12,31 +12,25 @@ And whatever I build, I try to keep it simple enough that the next person can pi
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%"><img src="./objects/infrastructure.webp" width="120" alt="Server rack with blinking lights"><br><b>Infrastructure</b><br>Mostly Azure, some AWS. VMs or managed services, whichever fits the job, so nothing is overbuilt.</td>
-    <td align="center" valign="top" width="50%"><img src="./objects/deployments.webp" width="120" alt="Blue and green containers swapping places"><br><b>Deployments</b><br>Blue-green releases with health checks, so updates go out with zero downtime.</td>
+    <td align="center" valign="top" width="50%"><img src="./objects/infrastructure.webp" width="120" alt="Server rack with blinking lights"><br><b>Infrastructure</b><br><samp>Mostly Azure, some AWS. VMs or managed services, whichever fits the job, so nothing is overbuilt.</samp></td>
+    <td align="center" valign="top" width="50%"><img src="./objects/deployments.webp" width="120" alt="Blue and green containers swapping places"><br><b>Deployments</b><br><samp>Blue-green releases with health checks, so updates go out with zero downtime.</samp></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="50%"><img src="./objects/security.webp" width="120" alt="Padlock clicking shut"><br><b>Security</b><br>Private by default, with SOPs, quarterly reviews and tested backups, so security isn't an afterthought.</td>
-    <td align="center" valign="top" width="50%"><img src="./objects/automation.webp" width="120" alt="Robot arm moving a box"><br><b>Automation</b><br>CI/CD pipelines and scripts that cut day-long jobs to hours, so the team can focus on real work.</td>
+    <td align="center" valign="top" width="50%"><img src="./objects/security.webp" width="120" alt="Padlock clicking shut"><br><b>Security</b><br><samp>Private by default, with SOPs, quarterly reviews and tested backups, so security isn't an afterthought.</samp></td>
+    <td align="center" valign="top" width="50%"><img src="./objects/automation.webp" width="120" alt="Robot arm moving a box"><br><b>Automation</b><br><samp>CI/CD pipelines and scripts that cut day-long jobs to hours, so the team can focus on real work.</samp></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="50%"><img src="./objects/monitoring.webp" width="120" alt="Gauge going into the red and setting off an alarm"><br><b>Monitoring</b><br>Health checks, metrics and logs, with alerts on top, so I know before users do.</td>
-    <td align="center" valign="top" width="50%"><img src="./objects/cost.webp" width="120" alt="Stack of coins getting smaller"><br><b>Cost</b><br>Right-sizing, tagging and cleanup, so we only pay for what we use.</td>
+    <td align="center" valign="top" width="50%"><img src="./objects/monitoring.webp" width="120" alt="Gauge going into the red and setting off an alarm"><br><b>Monitoring</b><br><samp>Health checks, metrics and logs, with alerts on top, so I know before users do.</samp></td>
+    <td align="center" valign="top" width="50%"><img src="./objects/cost.webp" width="120" alt="Stack of coins getting smaller"><br><b>Cost</b><br><samp>Right-sizing, tagging and cleanup, so we only pay for what we use.</samp></td>
   </tr>
 </table>
 
 ### What I use
 
-<p align="center">
-  <img src="./tools/git-github-actions.webp" width="88" alt="Git and GitHub Actions">
-  <img src="./tools/terraform.webp" width="88" alt="Terraform">
-  <img src="./tools/azure.webp" width="88" alt="Azure">
-  <img src="./tools/docker.webp" width="88" alt="Docker">
-  <img src="./tools/aks.webp" width="88" alt="Azure Kubernetes Service">
-  <img src="./tools/linux.webp" width="88" alt="Linux">
-  <img src="./tools/azure-monitor.webp" width="88" alt="Azure Monitor">
-  <img src="./tools/bash-python.webp" width="88" alt="Bash and Python">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./tools/skills-phone.svg">
+  <img src="./tools/skills.svg" width="100%" alt="What I use: Git + GitHub Actions, Terraform, Azure, Docker, AKS, Linux, Azure Monitor, Bash + Python. Also: Virtual Machines, App Service, Docker Swarm, VNets, Private endpoints, App Gateway, Cloudflare WAF, Key Vault, Entra ID, Storage Accounts, PostgreSQL, MongoDB Atlas, Grafana, Prometheus, AWS, Container Apps, Function Apps, Container Registry, NSGs, Private DNS, Nginx, RBAC, Azure Policy, Defender for Cloud, Redis, Elasticsearch, Databricks, Data Factory, Azure OpenAI, Cost Management">
+</picture>
 
 ### Let's connect
 
